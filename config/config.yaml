@@ -1,0 +1,5 @@
+project_name: "Data Science Project"
+version: "0.1.0"
+data_path: "data/"
+model_path: "models/"
+log_level: "INFO"
